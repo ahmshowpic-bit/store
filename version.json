@@ -1,17 +1,17 @@
 {
-    "versionCode":  52,
-    "versionName":  "1.0.51 (R38)",
-    "apkUrl":  "https://ahmshowpic-bit.github.io/store/FixManager-R38-signed.apk",
-    "sha256":  "a375020d5824eb87df40c978f9738cf21ce7217c3561b58bc81d109a1f541ce1",
+    "versionCode":  53,
+    "versionName":  "1.0.52 (R39)",
+    "apkUrl":  "https://ahmshowpic-bit.github.io/store/FixManager.apk",
+    "sha256":  "80185e43af03f19f9dcf1db192c8d71375bf9e6b30fb2417deadc8afd39a3d93",
     "sizeBytes":  13368986,
     "notes":  [
                   {
-                      "value":  "تحديث إلزامي من داخل التطبيق",
-                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r38-signing-kit (1)\\FixManager-R38-signing\\notes-ar.txt",
-                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r38-signing-kit (1)\\FixManager-R38-signing",
+                      "value":  "نسخة تجريبية لاختبار شاشة التحديث الإجباري.",
+                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r39-signing-kit\\FixManager-signing\\notes-ar.txt",
+                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r39-signing-kit\\FixManager-signing",
                       "PSChildName":  "notes-ar.txt",
                       "PSDrive":  {
-                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r38-signing-kit (1)\\FixManager-R38-signing",
+                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r39-signing-kit\\FixManager-signing",
                                       "Name":  "C",
                                       "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                       "Root":  "C:\\",
@@ -35,12 +35,12 @@
                       "ReadCount":  1
                   },
                   {
-                      "value":  "إصلاح إشعار رفع Drive",
-                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r38-signing-kit (1)\\FixManager-R38-signing\\notes-ar.txt",
-                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r38-signing-kit (1)\\FixManager-R38-signing",
+                      "value":  "مفيش تغيير في البيانات أو الترخيص.",
+                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r39-signing-kit\\FixManager-signing\\notes-ar.txt",
+                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r39-signing-kit\\FixManager-signing",
                       "PSChildName":  "notes-ar.txt",
                       "PSDrive":  {
-                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r38-signing-kit (1)\\FixManager-R38-signing",
+                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r39-signing-kit\\FixManager-signing",
                                       "Name":  "C",
                                       "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                       "Root":  "C:\\",
@@ -64,12 +64,12 @@
                       "ReadCount":  2
                   },
                   {
-                      "value":  "ربط Google Drive ثابت ورسائل أخطاء أوضح",
-                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r38-signing-kit (1)\\FixManager-R38-signing\\notes-ar.txt",
-                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r38-signing-kit (1)\\FixManager-R38-signing",
+                      "value":  "ثبّت التحديث وكمّل شغلك عادي.",
+                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r39-signing-kit\\FixManager-signing\\notes-ar.txt",
+                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r39-signing-kit\\FixManager-signing",
                       "PSChildName":  "notes-ar.txt",
                       "PSDrive":  {
-                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r38-signing-kit (1)\\FixManager-R38-signing",
+                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r39-signing-kit\\FixManager-signing",
                                       "Name":  "C",
                                       "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                       "Root":  "C:\\",
