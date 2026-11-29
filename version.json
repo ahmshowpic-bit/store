@@ -1,17 +1,17 @@
 {
-    "versionCode":  64,
-    "versionName":  "1.0.60 (R50)",
+    "versionCode":  66,
+    "versionName":  "1.0.60 (R52)",
     "apkUrl":  "https://ahmshowpic-bit.github.io/store/FixManager.apk",
-    "sha256":  "8053d5b92f893d0abac6cdc4e9a8f2289f127e9b44caeaa6243ad058506a8e48",
+    "sha256":  "557860e2c252ccf66fbdfe352cd18e8692fa0f522b4fe17a313586cf560a3c9e",
     "sizeBytes":  13373082,
     "notes":  [
                   {
-                      "value":  "R50: خانة البحث في المخزون والعملاء بقت تحت العنوان مباشرة قبل الأزرار والكروت.",
-                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r50-signing-kit\\FixManager-signing\\notes-ar.txt",
-                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r50-signing-kit\\FixManager-signing",
+                      "value":  "R52: احتفاظ بقفل التطبيق وأرقام الفنيين المحلية عند الاستعادة، دمج الفنيين، العربون لجهاز غير مسعّر، قائمتين لنسخ Drive، الاحتفاظ بآخر نسختين موبايل، وبعد الاستلام يرجع لقائمة الصيانة.",
+                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r52-signing-kit\\FixManager-signing\\notes-ar.txt",
+                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r52-signing-kit\\FixManager-signing",
                       "PSChildName":  "notes-ar.txt",
                       "PSDrive":  {
-                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r50-signing-kit\\FixManager-signing",
+                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r52-signing-kit\\FixManager-signing",
                                       "Name":  "C",
                                       "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                       "Root":  "C:\\",
@@ -35,12 +35,12 @@
                       "ReadCount":  1
                   },
                   {
-                      "value":  "معاه R47 وR46 وR45 وR44 وR43 وR42.",
-                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r50-signing-kit\\FixManager-signing\\notes-ar.txt",
-                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r50-signing-kit\\FixManager-signing",
+                      "value":  "معاه R51 وR47 وR46 وR45 وR44 وR43 وR42.",
+                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r52-signing-kit\\FixManager-signing\\notes-ar.txt",
+                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r52-signing-kit\\FixManager-signing",
                       "PSChildName":  "notes-ar.txt",
                       "PSDrive":  {
-                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r50-signing-kit\\FixManager-signing",
+                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r52-signing-kit\\FixManager-signing",
                                       "Name":  "C",
                                       "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                       "Root":  "C:\\",
