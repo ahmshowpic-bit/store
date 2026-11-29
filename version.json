@@ -1,17 +1,17 @@
 {
-    "versionCode":  56,
-    "versionName":  "1.0.55 (R42)",
+    "versionCode":  57,
+    "versionName":  "1.0.56 (R43)",
     "apkUrl":  "https://ahmshowpic-bit.github.io/store/FixManager.apk",
-    "sha256":  "f2318c2f0f5c955a2cc920186884573b0fc8298873c630bd60ff13ed669c9f19",
+    "sha256":  "5e3b82b4165359f5a9a62d9217e89809d7fa8995cf2e02a26fed106accee254e",
     "sizeBytes":  13368986,
     "notes":  [
                   {
-                      "value":  "R42: الموبايل يقدر يستعيد نسخة الكمبيوتر من Drive (بكلمة مرور نسخة الكمبيوتر).",
-                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r42-signing-kit\\FixManager-signing\\notes-ar.txt",
-                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r42-signing-kit\\FixManager-signing",
+                      "value":  "R43: لو Google Drive رفضت التوكن القديم، التطبيق يمسحه ويطلب موافقة جديدة، والرسالة بتبيّن رقم الخطأ.",
+                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r43-signing-kit\\FixManager-signing\\notes-ar.txt",
+                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r43-signing-kit\\FixManager-signing",
                       "PSChildName":  "notes-ar.txt",
                       "PSDrive":  {
-                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r42-signing-kit\\FixManager-signing",
+                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r43-signing-kit\\FixManager-signing",
                                       "Name":  "C",
                                       "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                       "Root":  "C:\\",
@@ -35,12 +35,12 @@
                       "ReadCount":  1
                   },
                   {
-                      "value":  "قفل التطبيق والترخيص في الموبايل بيفضلوا زي ما هم.",
-                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r42-signing-kit\\FixManager-signing\\notes-ar.txt",
-                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r42-signing-kit\\FixManager-signing",
+                      "value":  "معاه R42: استعادة نسخة الكمبيوتر من Drive على الموبايل.",
+                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r43-signing-kit\\FixManager-signing\\notes-ar.txt",
+                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r43-signing-kit\\FixManager-signing",
                       "PSChildName":  "notes-ar.txt",
                       "PSDrive":  {
-                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r42-signing-kit\\FixManager-signing",
+                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r43-signing-kit\\FixManager-signing",
                                       "Name":  "C",
                                       "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
                                       "Root":  "C:\\",
@@ -62,35 +62,6 @@
                                          "Drives":  "C D"
                                      },
                       "ReadCount":  2
-                  },
-                  {
-                      "value":  "صور الاستلام في الموبايل بتتفرغ بعد استعادة نسخة كمبيوتر (لأنها مش في النسخة).",
-                      "PSPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r42-signing-kit\\FixManager-signing\\notes-ar.txt",
-                      "PSParentPath":  "C:\\Users\\AHMED SAYED\\Downloads\\fixmanager-r42-signing-kit\\FixManager-signing",
-                      "PSChildName":  "notes-ar.txt",
-                      "PSDrive":  {
-                                      "CurrentLocation":  "Users\\AHMED SAYED\\Downloads\\fixmanager-r42-signing-kit\\FixManager-signing",
-                                      "Name":  "C",
-                                      "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
-                                      "Root":  "C:\\",
-                                      "Description":  "",
-                                      "MaximumSize":  null,
-                                      "Credential":  "System.Management.Automation.PSCredential",
-                                      "DisplayRoot":  null
-                                  },
-                      "PSProvider":  {
-                                         "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
-                                         "HelpFile":  "System.Management.Automation.dll-Help.xml",
-                                         "Name":  "FileSystem",
-                                         "PSSnapIn":  "Microsoft.PowerShell.Core",
-                                         "ModuleName":  "Microsoft.PowerShell.Core",
-                                         "Module":  null,
-                                         "Description":  "",
-                                         "Capabilities":  52,
-                                         "Home":  "C:\\Users\\AHMED SAYED",
-                                         "Drives":  "C D"
-                                     },
-                      "ReadCount":  3
                   }
               ]
 }
