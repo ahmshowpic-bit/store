@@ -291,7 +291,30 @@ footer b{color:var(--violet);font-weight:600}
   }
 }
 </script>
-</head>
+<style id="ux-storefront">
+.subnav{display:none}
+.hero-price{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 10px;margin:0 0 18px;line-height:1.6}
+.hero-price .hp-g{white-space:nowrap}
+.dl-help{font-size:.84rem;color:var(--muted);margin:10px 0 0}
+.dl-help a{color:var(--violet);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.subcta{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:8px 0 0;font-size:.9rem}
+.subcta a{color:var(--violet);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.subcta span{color:#b9b3d6}
+.actionbar{display:none}
+@media (max-width:600px){
+  .subnav{display:block;position:sticky;top:60px;z-index:9;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .subnav .wrap{display:flex;gap:16px;overflow-x:auto;padding:9px 16px;font-size:.86rem;white-space:nowrap;scrollbar-width:none}
+  .subnav a{text-decoration:none;color:var(--muted)}
+  .subnav::-webkit-scrollbar{display:none}
+  .wa-float{display:none}
+  body{padding-bottom:86px}
+  .actionbar{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:30;gap:8px;padding:10px 12px;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-top:1px solid var(--line);box-shadow:0 -10px 30px -18px rgba(60,40,160,.55);transform:translateY(110%);transition:transform .25s}
+  .actionbar.on{transform:none}
+  .actionbar .btn{flex:1;min-height:46px;font-size:.9rem;padding:8px 10px;border-radius:12px}
+  .actionbar .wa{flex:0 0 46px;height:46px;border-radius:12px;background:var(--wa);color:#04210f;display:grid;place-items:center}
+  .actionbar .wa svg{width:22px;height:22px}
+}
+</style></head>
 <body>
 
 <nav>
@@ -301,6 +324,7 @@ footer b{color:var(--violet);font-weight:600}
     <a class="btn btn-wa btn-sm" data-wa="أهلاً، عايز أعرف أكتر عن برنامج فيكس مانجر" href="#">واتساب</a>
   </div>
 </nav>
+<div class="subnav" aria-label="أقسام الصفحة"><div class="wrap"><a href="#screens">لقطات</a><a href="#features">المميزات</a><a href="#price">السعر</a><a href="#how">طريقة التفعيل</a><a href="#faq">أسئلة شائعة</a></div></div>
 
 <main class="wrap" id="top">
 
@@ -308,25 +332,25 @@ footer b{color:var(--violet);font-weight:600}
     <div>
       <h1>اعرف <em>ربحك الحقيقي</em> في محل الصيانة، وقطعك وفلوسك تحت عينك</h1>
       <p class="lead">برنامج عربي كامل لإدارة محلات الصيانة: العملاء والأجهزة وأوامر الشغل، المخزون وقطع الغيار، الموردين، الدرج والأرباح. يشتغل بدون إنترنت وبياناتك مشفّرة على جهازك.</p>
+      <a class="hero-price" href="#price"><span class="hp-g">الاشتراك يبدأ من <b>٢٩٩&nbsp;جنيه</b></span><span class="hp-g">ومدى الحياة <b>٩٩٩&nbsp;جنيه</b> بس</span></a>
       <div class="cta2">
         <div class="col">
           <a id="dl" class="btn btn-gold" href="https://github.com/ahmshowpic-bit/store/releases/latest/download/AhmedPro-Repair-Setup.exe">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3m0 12-4-4m4 4 4-4"/><path d="M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"/></svg>
             تحميل للويندوز <small id="dl-size"></small>
           </a>
-          <a class="btn btn-line btn-sm" href="#features">مميزات نسخة الويندوز</a>
         </div>
         <div class="col">
           <a id="dl-android" class="btn btn-and" href="FixManager.apk" download>
             <span class="new">جديد</span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.5a5.6 5.6 0 0 0-11.2 0V10h11.2v-.5ZM8.2 7.2a.7.7 0 1 1 0-1.4.7.7 0 0 1 0 1.4Zm7.6 0a.7.7 0 1 1 0-1.4.7.7 0 0 1 0 1.4ZM6.4 10.9V17a1.2 1.2 0 0 0 1.2 1.2h.7v2.4a1.1 1.1 0 0 0 2.2 0v-2.4h3v2.4a1.1 1.1 0 0 0 2.2 0v-2.4h.7a1.2 1.2 0 0 0 1.2-1.2v-6.1H6.4ZM4.3 11a1.1 1.1 0 0 0-1.1 1.1v4a1.1 1.1 0 0 0 2.2 0v-4A1.1 1.1 0 0 0 4.3 11Zm15.4 0a1.1 1.1 0 0 0-1.1 1.1v4a1.1 1.1 0 0 0 2.2 0v-4a1.1 1.1 0 0 0-1.1-1.1Z"/></svg>
             تحميل لأندرويد <small>(13 MB)</small>
           </a>
-          <a class="btn btn-line-and btn-sm" href="#android">مميزات نسخة الأندرويد</a>
         </div>
       </div>
-      <div class="cta"><a class="btn btn-line" href="#screens">شوف البرنامج من جوّه</a></div>
+      <p class="dl-help">التثبيت على ويندوز وأندرويد محتاج خطوة زيادة — <a href="#faq">طريقة التثبيت</a></p>
+      <div class="subcta"><a href="#features">مميزات نسخة الويندوز</a><span>·</span><a href="#android">مميزات نسخة الأندرويد</a><span>·</span><a href="#screens">شوف البرنامج من جوّه</a></div>
       <div class="chips"><span>بدون إنترنت</span><span>قاعدة بيانات مشفّرة</span><span>قفل بكود سري</span><span>صلاحيات مدير وفني</span></div>
-      <a class="hero-price" href="#price">الاشتراك يبدأ من <b>٢٩٩ جنيه</b>، ومدى الحياة <b>٩٩٩ جنيه</b> بس</a>
+      
     </div>
 
     <aside class="hero-card" aria-label="بطاقة البرنامج">
@@ -670,5 +694,8 @@ footer b{color:var(--violet);font-weight:600}
   els.forEach(function (el) { io.observe(el); });
 })();
 </script>
+<div class="actionbar" id="actionbar" aria-label="تحميل سريع"><a class="btn btn-and" href="FixManager.apk" download>تحميل أندرويد</a><a class="btn btn-gold" href="https://github.com/ahmshowpic-bit/store/releases/latest/download/AhmedPro-Repair-Setup.exe">تحميل ويندوز</a><a class="wa" data-wa="أهلاً، عايز أسأل عن برنامج فيكس مانجر" href="#" aria-label="تواصل معنا على واتساب"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm5.8 14.1c-.25.7-1.45 1.35-2 1.4-.5.05-1.15.07-1.85-.12a10.6 10.6 0 0 1-4.6-3.1 8.4 8.4 0 0 1-1.8-3.2c-.1-.9.4-1.6 1-1.9.2-.1.45-.1.6.1l.9 2c.1.2 0 .3-.1.4l-.5.6c-.1.15-.2.3-.1.5.3.7 1.6 2.4 3.1 3.2.3.15.5.1.65-.05l.7-.8c.15-.2.3-.15.5-.05l2 1c.2.1.3.2.3.35 0 .1 0 .6-.2 1.05Z"/></svg></a></div>
+<script>/* شريط تحميل ثابت على الموبايل بعد التمرير */
+(function(){var b=document.getElementById("actionbar");if(!b)return;function u(){(window.scrollY||document.documentElement.scrollTop||0)>520?b.classList.add("on"):b.classList.remove("on")}addEventListener("scroll",u,{passive:true});addEventListener("load",u);u()})();</script>
 </body>
 </html>
